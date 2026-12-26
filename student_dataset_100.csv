@@ -1,0 +1,101 @@
+Roll_No,Student_Name,Gender,Age,Department,Semester,Attendance_Percentage,Python_Marks,DBMS_Marks,Total_Marks,Result
+CE2026001,Ishaan Patil,Female,18,Information Technology,2,61,94,36,130,Pass
+CE2026002,Gauri Gaikwad,Male,17,Computer Engineering,2,69,89,28,117,Fail
+CE2026003,Shruti More,Female,18,Mechanical,5,72,25,45,70,Fail
+CE2026004,Priya Mane,Female,18,Information Technology,3,61,36,73,109,Pass
+CE2026005,Krishna Bhosale,Female,21,Electronics,1,84,93,40,133,Pass
+CE2026006,Saanvi Shinde,Female,21,Electronics,5,67,33,30,63,Fail
+CE2026007,Kunal Kadam,Male,18,Computer Engineering,4,72,83,71,154,Pass
+CE2026008,Rahul Bhosale,Female,18,Electronics,6,98,34,46,80,Fail
+CE2026009,Avani Chavan,Male,20,Mechanical,3,95,96,53,149,Pass
+CE2026010,Ananya Deshmukh,Male,17,Electronics,4,72,33,52,85,Fail
+CE2026011,Sakshi Mane,Male,20,Mechanical,6,84,43,58,101,Pass
+CE2026012,Atharv Chavan,Female,21,Mechanical,5,80,71,53,124,Pass
+CE2026013,Atharv Khot,Female,17,Computer Engineering,1,64,45,79,124,Pass
+CE2026014,Nandini Shinde,Female,20,Civil,4,88,57,95,152,Pass
+CE2026015,Aarav Pawar,Female,19,Computer Engineering,3,82,45,83,128,Pass
+CE2026016,Aarav Joshi,Male,21,Computer Engineering,6,74,89,50,139,Pass
+CE2026017,Rohan Bhosale,Male,21,Civil,1,93,66,87,153,Pass
+CE2026018,Vivaan Pawar,Female,19,Information Technology,1,70,97,35,132,Pass
+CE2026019,Reyansh Salunkhe,Male,21,Information Technology,2,97,85,95,180,Pass
+CE2026020,Rahul Joshi,Female,18,Civil,6,99,50,64,114,Pass
+CE2026021,Aditi Bhosale,Female,21,Mechanical,1,70,53,33,86,Fail
+CE2026022,Aarohi Patil,Male,21,Information Technology,1,59,32,54,86,Fail
+CE2026023,Sai Deshmukh,Female,17,Civil,2,72,87,52,139,Pass
+CE2026024,Avani Jadhav,Female,18,Mechanical,4,67,37,37,74,Pass
+CE2026025,Priya Bhosale,Female,20,Mechanical,6,58,37,32,69,Fail
+CE2026026,Aditi Mane,Male,18,Information Technology,2,89,82,42,124,Pass
+CE2026027,Priya Kulkarni,Female,20,Information Technology,1,83,95,37,132,Pass
+CE2026028,Arjun Pawar,Male,17,Information Technology,2,81,87,86,173,Pass
+CE2026029,Vedant Sawant,Male,18,Mechanical,1,79,58,83,141,Pass
+CE2026030,Sahil Gaikwad,Female,18,Information Technology,3,68,32,99,131,Fail
+CE2026031,Avani Deshmukh,Female,17,Computer Engineering,5,85,89,92,181,Pass
+CE2026032,Rahul Deshmukh,Male,18,Computer Engineering,5,59,55,76,131,Pass
+CE2026033,Ishaan Gurav,Male,21,Civil,1,94,35,78,113,Pass
+CE2026034,Gauri Gurav,Female,19,Information Technology,6,100,65,55,120,Pass
+CE2026035,Akash Sawant,Male,19,Mechanical,3,59,26,83,109,Fail
+CE2026036,Ira Gurav,Male,17,Civil,2,87,58,41,99,Pass
+CE2026037,Diya Shinde,Male,19,Electronics,2,83,94,63,157,Pass
+CE2026038,Ira Khot,Male,21,Electronics,6,61,42,58,100,Pass
+CE2026039,Ishaan Pawar,Male,19,Electronics,5,68,68,51,119,Pass
+CE2026040,Akash Khot,Female,19,Computer Engineering,1,95,79,60,139,Pass
+CE2026041,Aditya Patil,Female,18,Electronics,2,83,95,79,174,Pass
+CE2026042,Shruti Patil,Male,17,Information Technology,5,57,72,99,171,Pass
+CE2026043,Shruti Jadhav,Female,18,Computer Engineering,3,78,30,70,100,Fail
+CE2026044,Vedant Chavan,Male,19,Civil,4,94,44,55,99,Pass
+CE2026045,Rahul Kulkarni,Female,17,Information Technology,6,76,77,56,133,Pass
+CE2026046,Nikhil Kulkarni,Male,20,Computer Engineering,4,69,50,83,133,Pass
+CE2026047,Diya Kadam,Male,18,Computer Engineering,6,67,76,67,143,Pass
+CE2026048,Nikhil Shinde,Female,19,Civil,4,98,93,67,160,Pass
+CE2026049,Vivaan Pawar,Female,18,Civil,3,57,38,80,118,Pass
+CE2026050,Diya Mane,Female,21,Civil,1,79,98,49,147,Pass
+CE2026051,Akash Deshmukh,Female,17,Civil,5,98,50,71,121,Pass
+CE2026052,Priya Shinde,Female,21,Electronics,6,62,63,89,152,Pass
+CE2026053,Yash Gaikwad,Female,20,Electronics,5,63,49,78,127,Pass
+CE2026054,Saanvi Kulkarni,Female,20,Civil,1,74,61,51,112,Pass
+CE2026055,Priya Gurav,Female,20,Mechanical,4,98,52,90,142,Pass
+CE2026056,Neha Kulkarni,Male,19,Civil,6,95,67,36,103,Pass
+CE2026057,Pranav Kadam,Male,18,Information Technology,1,57,56,85,141,Pass
+CE2026058,Ira Shinde,Female,20,Civil,2,100,74,88,162,Pass
+CE2026059,Aditi Chavan,Male,17,Computer Engineering,4,69,47,91,138,Pass
+CE2026060,Pooja Deshmukh,Male,17,Mechanical,2,84,92,96,188,Pass
+CE2026061,Nandini Mane,Female,21,Civil,4,90,82,45,127,Pass
+CE2026062,Neha Naik,Female,18,Electronics,5,86,55,60,115,Pass
+CE2026063,Sneha Shinde,Female,18,Electronics,3,75,94,35,129,Pass
+CE2026064,Atharv Jadhav,Male,20,Information Technology,6,68,33,78,111,Fail
+CE2026065,Riya Mane,Female,20,Computer Engineering,2,81,74,99,173,Pass
+CE2026066,Vivaan Gurav,Female,20,Computer Engineering,3,74,74,78,152,Pass
+CE2026067,Avani Pawar,Male,20,Information Technology,3,82,87,28,115,Fail
+CE2026068,Saanvi Mane,Female,18,Mechanical,2,94,93,28,121,Fail
+CE2026069,Aditi Gurav,Male,17,Mechanical,2,84,48,31,79,Fail
+CE2026070,Akash Sawant,Female,18,Mechanical,3,76,73,60,133,Pass
+CE2026071,Riya Joshi,Male,20,Computer Engineering,6,89,31,69,100,Fail
+CE2026072,Kunal Shinde,Male,17,Information Technology,2,56,44,55,99,Pass
+CE2026073,Atharv Salunkhe,Male,21,Information Technology,4,99,57,72,129,Pass
+CE2026074,Rahul Mali,Male,18,Electronics,1,92,28,64,92,Fail
+CE2026075,Sakshi Sawant,Female,18,Computer Engineering,5,99,56,38,94,Pass
+CE2026076,Yash Mali,Male,21,Computer Engineering,3,89,79,72,151,Pass
+CE2026077,Sai Khot,Female,17,Mechanical,4,61,80,71,151,Pass
+CE2026078,Pooja Jadhav,Female,18,Civil,6,72,93,86,179,Pass
+CE2026079,Pooja Gaikwad,Female,19,Information Technology,1,72,82,56,138,Pass
+CE2026080,Pooja Gurav,Female,19,Computer Engineering,4,75,48,87,135,Pass
+CE2026081,Vedant Bhosale,Female,19,Electronics,5,99,60,96,156,Pass
+CE2026082,Aarav Khot,Male,17,Information Technology,6,81,87,96,183,Pass
+CE2026083,Pranav Salunkhe,Female,20,Computer Engineering,1,73,53,76,129,Pass
+CE2026084,Pranav Kadam,Female,20,Civil,5,77,79,95,174,Pass
+CE2026085,Aarohi Bhosale,Female,19,Electronics,3,69,40,49,89,Pass
+CE2026086,Ananya Pawar,Male,18,Information Technology,6,85,60,100,160,Pass
+CE2026087,Mira Mali,Female,17,Information Technology,3,69,71,47,118,Pass
+CE2026088,Yash Patil,Male,19,Computer Engineering,1,90,62,41,103,Pass
+CE2026089,Kavya Pawar,Male,21,Electronics,4,85,81,68,149,Pass
+CE2026090,Siddharth Deshmukh,Female,20,Computer Engineering,1,80,87,34,121,Fail
+CE2026091,Sakshi Deshmukh,Male,18,Civil,3,60,56,40,96,Pass
+CE2026092,Shruti Gaikwad,Male,21,Mechanical,4,83,63,100,163,Pass
+CE2026093,Priya Kadam,Male,21,Computer Engineering,2,95,52,58,110,Pass
+CE2026094,Reyansh Kulkarni,Male,18,Civil,1,65,25,77,102,Fail
+CE2026095,Sneha Mali,Female,19,Computer Engineering,2,73,61,83,144,Pass
+CE2026096,Sai Chavan,Female,21,Information Technology,4,62,94,53,147,Pass
+CE2026097,Rohan Joshi,Male,17,Computer Engineering,2,74,97,61,158,Pass
+CE2026098,Sneha Pawar,Female,19,Mechanical,3,87,94,88,182,Pass
+CE2026099,Sneha Shinde,Male,20,Electronics,5,71,28,36,64,Fail
+CE2026100,Kunal Gurav,Male,19,Civil,1,66,85,91,176,Pass
